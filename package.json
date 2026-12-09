@@ -1,0 +1,13 @@
+{
+  "name": "devops-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small ecommerce demo for practicing Docker and Jenkins",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

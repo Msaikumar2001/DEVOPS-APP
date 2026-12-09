@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f5f0">
+    <title>Little Market</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Little Market home">little market<span>.</span></a>
+      <a class="cart-link" href="#cart">Your bag <span id="cart-count">0</span></a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">GOOD THINGS, MADE SIMPLE</p>
+        <h1>A little joy<br>for everyday.</h1>
+        <p class="hero-copy">Thoughtful finds for your home, desk, and next adventure.</p>
+        <a class="button button-dark" href="#shop">Shop the collection</a>
+      </section>
+
+      <section class="shop-section" id="shop">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">THE COLLECTION</p>
+            <h2>Small things, big smiles</h2>
+          </div>
+          <p>Free shipping on orders over $50</p>
+        </div>
+        <div id="product-grid" class="product-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="cart-section" id="cart">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">YOUR PICKS</p>
+            <h2>Your bag</h2>
+          </div>
+        </div>
+        <div id="cart-items" class="cart-items">
+          <p class="empty-cart">Your bag is waiting for something lovely.</p>
+        </div>
+        <div class="cart-summary">
+          <span>Total</span>
+          <strong id="cart-total">$0.00</strong>
+        </div>
+        <button id="checkout-button" class="button button-dark" type="button" disabled>Checkout</button>
+        <p id="checkout-message" class="checkout-message" role="status"></p>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="/">little market<span>.</span></a>
+      <p>A tiny demo shop. Checkout is for practice only.</p>
+    </footer>
+  </body>
+</html>
