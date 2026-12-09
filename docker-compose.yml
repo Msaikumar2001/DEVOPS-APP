@@ -37,9 +37,11 @@ services:
       - sonar_extensions:/opt/sonarqube/extensions
       - sonar_logs:/opt/sonarqube/logs
     restart: unless-stopped
+
 volumes:
   jenkins_home:
   sonar_db_data:
   sonar_data:
   sonar_extensions:
   sonar_logs:
+  
